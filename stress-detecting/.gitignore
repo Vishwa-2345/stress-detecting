@@ -28,3 +28,6 @@ __pycache__/
 # Ignore IDE settings
 .vscode/
 .idea/
+
+
+stress-detecting/backend/serviceaccountkey.json
