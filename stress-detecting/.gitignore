@@ -1,0 +1,30 @@
+# Ignore Python virtual environments
+venv/
+.env/
+
+# Ignore Python cache
+venv/
+__pycache__/
+*.pyd
+*.dll
+*.lib
+*.h5
+*.ckpt
+*.pt
+*.tflite
+
+# Ignore model weights
+*.h5
+*.hdf5
+*.ckpt
+*.pth
+*.pt
+*.tflite
+
+# Ignore temporary and log files
+*.log
+.DS_Store
+
+# Ignore IDE settings
+.vscode/
+.idea/
