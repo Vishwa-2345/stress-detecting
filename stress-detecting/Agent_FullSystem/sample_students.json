@@ -1,0 +1,48 @@
+[
+  {
+    "id": 1,
+    "name": "Alice Johnson",
+    "email": "alice@student.com",
+    "password": "student123",
+    "regNo": "STU001",
+    "class": "12",
+    "section": "A",
+    "mentorId": 1,
+    "stressLevel": 45,
+    "stressCategory": "neutral",
+    "keyPoints": ["exam", "tired", "study load"],
+    "phone": "+91-9876543210",
+    "photoPath": "../Agent2_FaceMatchingEduserve/eduserve_photos/0001.jpg",
+    "feedbackHistory": [
+      {
+        "date": "2025-10-05",
+        "feedback": "Had a long day preparing for exams, a bit tired.",
+        "stressLevel": 45,
+        "stressCategory": "neutral"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Bob Smith",
+    "email": "bob@student.com",
+    "password": "student123",
+    "regNo": "STU002",
+    "class": "11",
+    "section": "B",
+    "mentorId": 1,
+    "stressLevel": 78,
+    "stressCategory": "negative",
+    "keyPoints": ["exam", "pressure", "family"],
+    "phone": "+91-9876543211",
+    "photoPath": "../Agent2_FaceMatchingEduserve/eduserve_photos/0002.jpg",
+    "feedbackHistory": [
+      {
+        "date": "2025-10-05",
+        "feedback": "Feeling stressed about exams and family expectations.",
+        "stressLevel": 78,
+        "stressCategory": "negative"
+      }
+    ]
+  }
+]

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Firebase Test</title>
+</head>
+<body>
+    <h1>Firebase Test</h1>
+    <button onclick="testFirebase()">Test Firebase</button>
+    <div id="output"></div>
+
+    <script type="module">
+        import { initializeApp } from 'https://www.gstatic.com/firebasejs/9.0.0/firebase-app.js';
+        import { getDatabase, ref, set, get } from 'https://www.gstatic.com/firebasejs/9.0.0/firebase-database.js';
+
+        // Your Firebase config
+        const firebaseConfig = {
+            apiKey: "AIzaSyApOaYv2W6pz0HqkUh5k6wzyHFs44DsKBs",
+            authDomain: "stress-detection-6c6fb.firebaseapp.com",
+            databaseURL: "https://stress-detection-6c6fb-default-rtdb.asia-southeast1.firebasedatabase.app",
+            projectId: "stress-detection-6c6fb",
+            storageBucket: "stress-detection-6c6fb.firebasestorage.app",
+            messagingSenderId: "545772567029",
+            appId: "1:545772567029:web:c498a1a72a12ca756708bc",
+            measurementId: "G-BM8LPLKL5T"
+        };
+
+        const app = initializeApp(firebaseConfig);
+        const database = getDatabase(app);
+
+        window.testFirebase = async function() {
+            const output = document.getElementById('output');
+            
+            try {
+                output.innerHTML = 'Testing Firebase connection...<br>';
+                
+                // Test write
+                const testRef = ref(database, 'test');
+                await set(testRef, {
+                    message: 'Hello Firebase!',
+                    timestamp: new Date().toISOString()
+                });
+                
+                output.innerHTML += 'Write successful!<br>';
+                
+                // Test read
+                const snapshot = await get(testRef);
+                if (snapshot.exists()) {
+                    output.innerHTML += 'Read successful: ' + JSON.stringify(snapshot.val()) + '<br>';
+                } else {
+                    output.innerHTML += 'No data found<br>';
+                }
+                
+            } catch (error) {
+                output.innerHTML += 'Error: ' + error.message + '<br>';
+                console.error('Firebase error:', error);
+            }
+        };
+    </script>
+</body>
+</html>

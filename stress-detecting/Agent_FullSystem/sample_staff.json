@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "name": "Mr. John Doe",
+    "email": "john@staff.com",
+    "password": "staff123",
+    "role": "teacher",
+    "subjects": ["Math", "Physics"],
+    "mentees": [1, 2]
+  },
+  {
+    "id": 2,
+    "name": "Ms. Jane Smith",
+    "email": "jane@staff.com",
+    "password": "admin123",
+    "role": "admin"
+  }
+]
